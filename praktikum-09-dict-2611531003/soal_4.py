@@ -1,5 +1,5 @@
-all_students = input().split()
-submitted = input().split()
+all_students = input('Jumlah mahasiswa:').split()
+submitted = input('Jumlah yang mengumpulkan:').split()
 
 set_students = set(all_students)
 set_submitted = set(submitted)
