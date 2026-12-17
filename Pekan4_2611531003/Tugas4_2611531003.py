@@ -60,11 +60,11 @@ if is_valid_paket_1003 and jumlah_tiket_1003 > 0:
     # 3. Validasi Izin Kendali Wahana Menggunakan if - elif - else & Operator Logika
     print("\n--- KELAYAKAN PENGENDARA WAHANA ---")
     if paket_1003 == 3:
-        if umur_pengunjung_1003 >= 17 and sim_1003 == 'y':
+        if umur_pengunjung_1003 >= 17 and sim_pengunjung_1003 == 'y':
             print("Status Akses: Anda sudah dewasa dan boleh mengendarai ATV sendiri.")
-        elif umur_pengunjung_1003 >= 17 and sim_1003 != 'y':
+        elif umur_pengunjung_1003 >= 17 and sim_pengunjung_1003 != 'y':
             print("Status Akses: Anda sudah dewasa tetapi tidak boleh bawa motor ATV (wajib didampingi instruktur).")
-        elif umur_pengunjung_1003 < 17 and sim_1003 == 'y':
+        elif umur_pengunjung_1003 < 17 and sim_pengunjung_1003 == 'y':
             print("Status Akses: Identitas tidak valid: Belum cukup umur memiliki SIM.")
         else:
             print("Status Akses: Anda belum cukup umur dan tidak boleh bawa motor ATV.")
